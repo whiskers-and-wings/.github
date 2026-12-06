@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Whiskers &amp; Wings — A naturalist bubble shooter across Red Panda Grove, Sunlit Cat Loft, and Songbird Canopy.">
+  <defs>
+    <clipPath id="clip_light">
+      <rect x="0.5" y="0.5" width="1279" height="359" rx="22"/>
+    </clipPath>
+    <linearGradient id="bg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f4e8"/>
+      <stop offset="100%" stop-color="#ece5d3"/>
+    </linearGradient>
+    <radialGradient id="org_light_aura" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c75729" stop-opacity="0.10"/><stop offset="65%" stop-color="#c75729" stop-opacity="0.03"/><stop offset="100%" stop-color="#c75729" stop-opacity="0"/></radialGradient>
+<radialGradient id="org_light_b_red" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#ff7a85"/><stop offset="56%" stop-color="#e62945"/><stop offset="100%" stop-color="#850d24"/></radialGradient>
+<radialGradient id="org_light_b_blue" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#73c7ff"/><stop offset="56%" stop-color="#1f7af2"/><stop offset="100%" stop-color="#0d338f"/></radialGradient>
+<radialGradient id="org_light_b_green" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#7af2ad"/><stop offset="56%" stop-color="#1ab866"/><stop offset="100%" stop-color="#0a5c30"/></radialGradient>
+<radialGradient id="org_light_b_yellow" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#ffed7a"/><stop offset="56%" stop-color="#f5b814"/><stop offset="100%" stop-color="#996105"/></radialGradient>
+<radialGradient id="org_light_b_orange" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#ffb86b"/><stop offset="56%" stop-color="#f56e1f"/><stop offset="100%" stop-color="#943308"/></radialGradient>
+<radialGradient id="org_light_b_purple" cx="35%" cy="32%" r="68%"><stop offset="0%" stop-color="#d199ff"/><stop offset="56%" stop-color="#8f3de6"/><stop offset="100%" stop-color="#4a178a"/></radialGradient>
+    <clipPath id="omed_light_red_panda_c"><circle cx="692.0" cy="162.0" r="37.0"/></clipPath>
+<radialGradient id="omed_light_red_panda_h" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#ed7d3d"/><stop offset="100%" stop-color="#c44b20"/></radialGradient><clipPath id="omed_light_songbird_c"><circle cx="844.0" cy="162.0" r="37.0"/></clipPath>
+<radialGradient id="omed_light_songbird_h" cx="45%" cy="30%" r="70%"><stop offset="0%" stop-color="#3396cc"/><stop offset="100%" stop-color="#19558a"/></radialGradient><clipPath id="omed_light_cat_loft_c"><circle cx="768.0" cy="144.0" r="43.0"/></clipPath>
+<radialGradient id="omed_light_cat_loft_h" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#e89444"/><stop offset="100%" stop-color="#be6428"/></radialGradient>
+  </defs>
+
+  <g clip-path="url(#clip_light)">
+    <rect x="0" y="0" width="1280" height="360" fill="url(#bg_light)"/>
+    <!-- Delicate archival botanical corner leaves -->
+    <path d="M 24.0,34.0 Q 37.0,54.9 61.5,57.0 Q 48.5,36.1 24.0,34.0 Z" fill="#b8491f" fill-opacity="0.11"/>
+    <path d="M 18.0,62.0 Q 33.1,73.9 51.5,68.1 Q 36.3,56.2 18.0,62.0 Z" fill="#4c8a5c" fill-opacity="0.14"/>
+    <circle cx="1018.0" cy="178.0" r="170.0" fill="url(#org_light_aura)"/>
+<circle cx="928.0" cy="285.5" r="3.5" fill="#c75729" fill-opacity="0.84"/>
+<circle cx="950.2" cy="277.7" r="3.5" fill="#c75729" fill-opacity="0.81"/>
+<circle cx="972.4" cy="269.9" r="3.5" fill="#c75729" fill-opacity="0.78"/>
+<circle cx="994.7" cy="262.2" r="3.5" fill="#c75729" fill-opacity="0.76"/>
+<circle cx="1016.9" cy="254.4" r="3.5" fill="#c75729" fill-opacity="0.73"/>
+<circle cx="1039.1" cy="246.6" r="3.5" fill="#c75729" fill-opacity="0.70"/>
+<circle cx="1061.3" cy="238.8" r="3.5" fill="#c75729" fill-opacity="0.67"/>
+<circle cx="1083.6" cy="231.1" r="3.5" fill="#c75729" fill-opacity="0.64"/>
+<circle cx="1105.8" cy="223.3" r="3.5" fill="#c75729" fill-opacity="0.62"/>
+<circle cx="1128.0" cy="215.5" r="3.5" fill="#c75729" fill-opacity="0.84"/>
+<circle cx="1112.4" cy="207.7" r="3.5" fill="#c75729" fill-opacity="0.78"/>
+<circle cx="1096.8" cy="199.9" r="3.5" fill="#c75729" fill-opacity="0.71"/>
+<circle cx="1081.1" cy="192.1" r="3.5" fill="#c75729" fill-opacity="0.65"/>
+<circle cx="1128.0" cy="215.5" r="7.5" fill="none" stroke="#c75729" stroke-width="2" stroke-opacity="0.78"/>
+<ellipse cx="943.0" cy="79.3" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="943.0" cy="76.4" r="24.0" fill="url(#org_light_b_red)"/>
+<ellipse cx="943.0" cy="87.9" rx="11.5" ry="5.0" fill="#ff7a85" fill-opacity="0.30"/>
+<ellipse cx="937.2" cy="65.8" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="943.0" cy="76.4" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<circle cx="943.0" cy="76.4" r="8.6" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="993.0" cy="79.3" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="993.0" cy="76.4" r="24.0" fill="url(#org_light_b_red)"/>
+<ellipse cx="993.0" cy="87.9" rx="11.5" ry="5.0" fill="#ff7a85" fill-opacity="0.30"/>
+<ellipse cx="987.2" cy="65.8" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="993.0" cy="76.4" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<circle cx="993.0" cy="76.4" r="8.6" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1043.0" cy="79.3" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1043.0" cy="76.4" r="24.0" fill="url(#org_light_b_blue)"/>
+<ellipse cx="1043.0" cy="87.9" rx="11.5" ry="5.0" fill="#73c7ff" fill-opacity="0.30"/>
+<ellipse cx="1037.2" cy="65.8" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1043.0" cy="76.4" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1043.0,67.8 L 1051.6,76.4 L 1043.0,85.0 L 1034.4,76.4 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1093.0" cy="79.3" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1093.0" cy="76.4" r="24.0" fill="url(#org_light_b_green)"/>
+<ellipse cx="1093.0" cy="87.9" rx="11.5" ry="5.0" fill="#7af2ad" fill-opacity="0.30"/>
+<ellipse cx="1087.2" cy="65.8" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1093.0" cy="76.4" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1093.0,67.8 L 1101.2,82.9 L 1084.8,82.9 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1143.0" cy="79.3" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1143.0" cy="76.4" r="24.0" fill="url(#org_light_b_yellow)"/>
+<ellipse cx="1143.0" cy="87.9" rx="11.5" ry="5.0" fill="#ffed7a" fill-opacity="0.30"/>
+<ellipse cx="1137.2" cy="65.8" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1143.0" cy="76.4" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<polygon points="1143.0,67.3 1145.7,73.6 1152.1,76.4 1145.7,79.1 1143.0,85.5 1140.3,79.1 1133.9,76.4 1140.3,73.6" fill="#ffffff" fill-opacity="0.62"/>
+<ellipse cx="968.0" cy="122.6" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="968.0" cy="119.7" r="24.0" fill="url(#org_light_b_orange)"/>
+<ellipse cx="968.0" cy="131.2" rx="11.5" ry="5.0" fill="#ffb86b" fill-opacity="0.30"/>
+<ellipse cx="962.2" cy="109.1" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="968.0" cy="119.7" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 960.9,119.7 L 975.1,119.7 M 968.0,112.6 L 968.0,126.8" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.8" stroke-linecap="round"/>
+<ellipse cx="1018.0" cy="122.6" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1018.0" cy="119.7" r="24.0" fill="url(#org_light_b_blue)"/>
+<ellipse cx="1018.0" cy="131.2" rx="11.5" ry="5.0" fill="#73c7ff" fill-opacity="0.30"/>
+<ellipse cx="1012.2" cy="109.1" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1018.0" cy="119.7" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1018.0,111.1 L 1026.6,119.7 L 1018.0,128.3 L 1009.4,119.7 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1068.0" cy="122.6" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1068.0" cy="119.7" r="24.0" fill="url(#org_light_b_purple)"/>
+<ellipse cx="1068.0" cy="131.2" rx="11.5" ry="5.0" fill="#d199ff" fill-opacity="0.30"/>
+<ellipse cx="1062.2" cy="109.1" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1068.0" cy="119.7" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<polygon points="1075.5,115.4 1075.5,124.0 1068.0,128.3 1060.5,124.0 1060.5,115.4 1068.0,111.1" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1118.0" cy="122.6" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1118.0" cy="119.7" r="24.0" fill="url(#org_light_b_green)"/>
+<ellipse cx="1118.0" cy="131.2" rx="11.5" ry="5.0" fill="#7af2ad" fill-opacity="0.30"/>
+<ellipse cx="1112.2" cy="109.1" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1118.0" cy="119.7" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1118.0,111.1 L 1126.2,126.2 L 1109.8,126.2 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="993.0" cy="165.9" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="993.0" cy="163.0" r="24.0" fill="url(#org_light_b_yellow)"/>
+<ellipse cx="993.0" cy="174.5" rx="11.5" ry="5.0" fill="#ffed7a" fill-opacity="0.30"/>
+<ellipse cx="987.2" cy="152.4" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="993.0" cy="163.0" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<polygon points="993.0,153.9 995.7,160.3 1002.1,163.0 995.7,165.7 993.0,172.1 990.3,165.7 983.9,163.0 990.3,160.3" fill="#ffffff" fill-opacity="0.62"/>
+<ellipse cx="1043.0" cy="165.9" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1043.0" cy="163.0" r="24.0" fill="url(#org_light_b_purple)"/>
+<ellipse cx="1043.0" cy="174.5" rx="11.5" ry="5.0" fill="#d199ff" fill-opacity="0.30"/>
+<ellipse cx="1037.2" cy="152.4" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1043.0" cy="163.0" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<polygon points="1050.5,158.7 1050.5,167.3 1043.0,171.6 1035.5,167.3 1035.5,158.7 1043.0,154.4" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1093.0" cy="165.9" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1093.0" cy="163.0" r="24.0" fill="url(#org_light_b_red)"/>
+<ellipse cx="1093.0" cy="174.5" rx="11.5" ry="5.0" fill="#ff7a85" fill-opacity="0.30"/>
+<ellipse cx="1087.2" cy="152.4" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1093.0" cy="163.0" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<circle cx="1093.0" cy="163.0" r="8.6" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+<ellipse cx="1018.0" cy="209.2" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1018.0" cy="206.3" r="24.0" fill="url(#org_light_b_orange)"/>
+<ellipse cx="1018.0" cy="217.8" rx="11.5" ry="5.0" fill="#ffb86b" fill-opacity="0.30"/>
+<ellipse cx="1012.2" cy="195.7" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1018.0" cy="206.3" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1010.9,206.3 L 1025.1,206.3 M 1018.0,199.2 L 1018.0,213.4" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.8" stroke-linecap="round"/>
+<ellipse cx="1068.0" cy="209.2" rx="23.0" ry="22.6" fill="#000000" fill-opacity="0.14"/>
+<circle cx="1068.0" cy="206.3" r="24.0" fill="url(#org_light_b_blue)"/>
+<ellipse cx="1068.0" cy="217.8" rx="11.5" ry="5.0" fill="#73c7ff" fill-opacity="0.30"/>
+<ellipse cx="1062.2" cy="195.7" rx="6.7" ry="3.8" fill="#ffffff" fill-opacity="0.56"/>
+<circle cx="1068.0" cy="206.3" r="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1"/>
+<path d="M 1068.0,197.7 L 1076.6,206.3 L 1068.0,214.9 L 1059.4,206.3 Z" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.4"/>
+    <circle cx="692.0" cy="162.0" r="41.0" fill="#f8f4e8"/><g clip-path="url(#omed_light_red_panda_c)">
+<circle cx="692.0" cy="162.0" r="37.0" fill="#f8f3e4"/>
+<path d="M 668.0,165.7 Q 678.0,160.7 680.6,149.8 Q 670.5,154.7 668.0,165.7 Z" fill="#5c9967" fill-opacity="0.28"/>
+<path d="M 714.9,156.4 Q 713.9,145.9 705.2,139.8 Q 706.3,150.4 714.9,156.4 Z" fill="#5c9967" fill-opacity="0.28"/>
+<rect x="658.7" y="167.9" width="30.3" height="13.3" rx="6.7" fill="#c44b20"/>
+<rect x="664.6" y="168.3" width="3.7" height="12.6" rx="2" fill="#381f17" fill-opacity="0.7"/>
+<rect x="672.0" y="168.3" width="3.7" height="12.6" rx="2" fill="#381f17" fill-opacity="0.7"/>
+<ellipse cx="692.0" cy="176.8" rx="19.2" ry="14.8" fill="#381f17"/>
+<ellipse cx="692.0" cy="175.3" rx="13.3" ry="9.2" fill="#c44b20"/>
+<circle cx="677.9" cy="146.5" r="7.4" fill="#faf0dc"/>
+<circle cx="677.9" cy="147.2" r="4.4" fill="#c44b20"/>
+<circle cx="706.1" cy="146.5" r="7.4" fill="#faf0dc"/>
+<circle cx="706.1" cy="147.2" r="4.4" fill="#c44b20"/>
+<ellipse cx="692.0" cy="158.3" rx="19.2" ry="16.7" fill="url(#omed_light_red_panda_h)"/>
+<ellipse cx="681.6" cy="163.8" rx="6.7" ry="4.8" fill="#faf0dc"/>
+<ellipse cx="702.4" cy="163.8" rx="6.7" ry="4.8" fill="#faf0dc"/>
+<ellipse cx="685.3" cy="153.1" rx="3.3" ry="2.0" fill="#faf0dc"/>
+<ellipse cx="698.7" cy="153.1" rx="3.3" ry="2.0" fill="#faf0dc"/>
+<ellipse cx="692.0" cy="164.2" rx="7.0" ry="5.2" fill="#faf0dc"/>
+<ellipse cx="692.0" cy="163.1" rx="2.6" ry="1.8" fill="#381f17"/>
+<circle cx="684.6" cy="158.3" r="2.6" fill="#2b1710"/>
+<circle cx="683.9" cy="157.6" r="0.9" fill="#ffffff"/>
+<circle cx="699.4" cy="158.3" r="2.6" fill="#2b1710"/>
+<circle cx="698.7" cy="157.6" r="0.9" fill="#ffffff"/>
+</g>
+<circle cx="692.0" cy="162.0" r="38.5" fill="none" stroke="#c75729" stroke-opacity="0.72" stroke-width="2.5"/><circle cx="844.0" cy="162.0" r="41.0" fill="#f8f4e8"/><g clip-path="url(#omed_light_songbird_c)">
+<circle cx="844.0" cy="162.0" r="37.0" fill="#f4f6ee"/>
+<path d="M 812.5,178.3 Q 844.0,174.6 874.3,182.0" fill="none" stroke="#785c52" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="824.8" cy="173.2" r="3.1" fill="#faadc2" fill-opacity="0.78"/>
+<circle cx="828.2" cy="175.7" r="3.1" fill="#faadc2" fill-opacity="0.78"/>
+<circle cx="826.9" cy="179.7" r="3.1" fill="#faadc2" fill-opacity="0.78"/>
+<circle cx="822.6" cy="179.7" r="3.1" fill="#faadc2" fill-opacity="0.78"/>
+<circle cx="821.3" cy="175.7" r="3.1" fill="#faadc2" fill-opacity="0.78"/>
+<circle cx="824.8" cy="176.8" r="1.5" fill="#fad661" fill-opacity="0.98"/>
+<polygon points="836.6,167.2 817.4,175.3 821.8,180.5 841.0,173.1" fill="#185185"/>
+<ellipse cx="845.5" cy="162.7" rx="17.8" ry="16.3" fill="url(#omed_light_songbird_h)"/>
+<ellipse cx="849.9" cy="166.4" rx="11.5" ry="10.0" fill="#f27d52"/>
+<ellipse cx="849.2" cy="172.4" rx="7.4" ry="4.8" fill="#faf1dc" fill-opacity="0.88"/>
+<path d="M 833.6,161.3 Q 841.0,174.6 851.4,168.7 Q 844.7,157.6 833.6,161.3 Z" fill="#298bc2" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M 843.3,147.9 Q 842.5,141.3 835.9,140.5" fill="none" stroke="#298bc2" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="859.5,155.3 869.2,158.3 859.5,161.3" fill="#f0b23c"/>
+<circle cx="852.1" cy="156.1" r="4.1" fill="#faf1dc" fill-opacity="0.85"/>
+<circle cx="852.1" cy="156.1" r="3.0" fill="#1f2128"/>
+<circle cx="851.4" cy="155.3" r="1.1" fill="#ffffff"/>
+</g>
+<circle cx="844.0" cy="162.0" r="38.5" fill="none" stroke="#338ac7" stroke-opacity="0.72" stroke-width="2.5"/><circle cx="768.0" cy="144.0" r="47.0" fill="#f8f4e8"/><g clip-path="url(#omed_light_cat_loft_c)">
+<circle cx="768.0" cy="144.0" r="43.0" fill="#fcf4e4"/>
+<polygon points="755.1,101.0 783.0,101.0 759.4,187.0 731.5,187.0" fill="#f7c86a" fill-opacity="0.22"/>
+<path d="M 756.0,162.9 C 734.5,162.1 732.7,142.3 743.9,135.4" fill="none" stroke="#e0883c" stroke-width="7.7" stroke-linecap="round"/>
+<ellipse cx="768.0" cy="162.1" rx="19.8" ry="16.3" fill="#e0883c"/>
+<ellipse cx="768.0" cy="162.1" rx="10.8" ry="12.0" fill="#fcf3e1"/>
+<polygon points="762.8,126.8 748.2,114.8 748.2,137.1" fill="#e0883c"/>
+<polygon points="759.4,127.7 750.8,119.9 750.8,133.7" fill="#f7b9bd"/>
+<polygon points="773.2,126.8 787.8,114.8 787.8,137.1" fill="#e0883c"/>
+<polygon points="776.6,127.7 785.2,119.9 785.2,133.7" fill="#f7b9bd"/>
+<ellipse cx="768.0" cy="140.6" rx="21.5" ry="18.1" fill="url(#omed_light_cat_loft_h)"/>
+<ellipse cx="768.0" cy="147.4" rx="12.0" ry="7.7" fill="#fcf3e1"/>
+<line x1="763.3" y1="124.2" x2="763.3" y2="132.0" stroke="#994b1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="768.0" y1="123.4" x2="768.0" y2="132.8" stroke="#994b1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="772.7" y1="124.2" x2="772.7" y2="132.0" stroke="#994b1e" stroke-width="1.9" stroke-linecap="round"/>
+<circle cx="759.4" cy="140.6" r="4.1" fill="#38ad75"/>
+<circle cx="759.4" cy="140.6" r="2.2" fill="#2b1e1b"/>
+<circle cx="758.1" cy="139.3" r="1.1" fill="#ffffff"/>
+<circle cx="776.6" cy="140.6" r="4.1" fill="#38ad75"/>
+<circle cx="776.6" cy="140.6" r="2.2" fill="#2b1e1b"/>
+<circle cx="775.3" cy="139.3" r="1.1" fill="#ffffff"/>
+<ellipse cx="768.0" cy="145.7" rx="2.4" ry="1.5" fill="#f28f9e"/>
+<line x1="758.5" y1="147.0" x2="743.9" y2="145.7" stroke="#4a3832" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="758.5" y1="149.2" x2="744.4" y2="150.9" stroke="#4a3832" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="777.5" y1="147.0" x2="792.1" y2="145.7" stroke="#4a3832" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="777.5" y1="149.2" x2="791.6" y2="150.9" stroke="#4a3832" stroke-opacity="0.45" stroke-width="1"/>
+</g>
+<circle cx="768.0" cy="144.0" r="44.5" fill="none" stroke="#d17a2c" stroke-opacity="0.72" stroke-width="2.5"/>
+
+    <!-- Editorial Brand Lockup -->
+    <text x="68" y="128" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="60" font-weight="600" letter-spacing="-1.4" fill="#231f1a">Whiskers &amp; Wings</text>
+    <text x="70" y="176" font-family="Georgia, 'New York', 'Iowan Old Style', 'Times New Roman', serif" font-size="22" font-weight="400" letter-spacing="-0.2" fill="#231f1a" fill-opacity="0.88">A cozy naturalist bubble shooter for iPhone, iPad, and Mac.</text>
+    <text x="70" y="214" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#5b5449">30 handcrafted stages · 30 Field Guide animal facts · Offline, private, and accessible.</text>
+    <text x="70" y="242" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#5b5449" fill-opacity="0.86">Companions: Rusty the Red Panda · Mochi the Cat · Pip the Songbird</text>
+
+    <line x1="68" y1="278" x2="612" y2="278" stroke="#ded5c2" stroke-width="1"/>
+    <circle cx="72.5" cy="306" r="4.5" fill="#b8491f"/><text x="84.0" y="310.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#5b5449">Red Panda Grove</text><circle cx="238.5" cy="306" r="4.5" fill="#b5611a"/><text x="250.0" y="310.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#5b5449">Sunlit Cat Loft</text><circle cx="404.5" cy="306" r="4.5" fill="#246da1"/><text x="416.0" y="310.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#5b5449">Songbird Canopy</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="22" fill="none" stroke="#d5cbb6" stroke-width="1"/>
+</svg>
